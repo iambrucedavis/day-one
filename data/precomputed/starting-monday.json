@@ -1,0 +1,51 @@
+{
+  "intent": "First-day setup",
+  "summary": "Welcome to Northwind. Let's get your profile set up and see exactly what your first day looks like.",
+  "blocks": [
+    {
+      "type": "profile_wizard",
+      "props": {
+        "heading": "Set up your profile",
+        "steps": [
+          {
+            "title": "The basics",
+            "fields": [
+              { "id": "fullName", "label": "Full name", "kind": "text", "placeholder": "Jordan Rivera" },
+              { "id": "preferredName", "label": "Preferred name", "kind": "text", "placeholder": "Jordan" },
+              { "id": "startDate", "label": "Start date", "kind": "date" }
+            ]
+          },
+          {
+            "title": "Your role",
+            "fields": [
+              { "id": "team", "label": "Team", "kind": "select", "options": ["Product", "Engineering", "Design", "Go-to-Market", "People Ops"] },
+              { "id": "location", "label": "Work location", "kind": "select", "options": ["Charlotte HQ", "Remote — US", "Hybrid"] },
+              { "id": "timezone", "label": "Time zone", "kind": "select", "options": ["Eastern", "Central", "Mountain", "Pacific"] }
+            ]
+          },
+          {
+            "title": "Logistics",
+            "fields": [
+              { "id": "shirtSize", "label": "Swag size", "kind": "select", "options": ["XS", "S", "M", "L", "XL", "XXL"] },
+              { "id": "dietary", "label": "Dietary notes", "kind": "text", "placeholder": "Anything the team should know" }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "progress_ring",
+      "props": {
+        "heading": "Your day-one checklist",
+        "tasks": [
+          { "label": "Sign your offer letter", "status": "done" },
+          { "label": "Complete your profile", "status": "active" },
+          { "label": "Pick up your laptop and badge", "status": "todo" },
+          { "label": "Set up two-factor authentication", "status": "todo" },
+          { "label": "Meet your onboarding buddy", "status": "todo" },
+          { "label": "Finish HR paperwork (I-9, W-4)", "status": "todo" }
+        ]
+      }
+    }
+  ]
+}

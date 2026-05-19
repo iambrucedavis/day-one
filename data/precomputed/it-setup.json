@@ -1,0 +1,22 @@
+{
+  "intent": "IT and access setup",
+  "summary": "Here's everything IT will set you up with at Northwind — check items off as they're handed over.",
+  "blocks": [
+    {
+      "type": "equipment_checklist",
+      "props": {
+        "heading": "Your IT setup",
+        "items": [
+          { "label": "MacBook Pro 14-inch", "detail": "Pre-imaged with the Northwind baseline.", "owner": "IT", "preChecked": true },
+          { "label": "Building and floor badge", "detail": "Charlotte HQ — activates on your start date.", "owner": "Facilities" },
+          { "label": "Okta account and single sign-on", "detail": "Your front door to every Northwind app.", "owner": "IT", "preChecked": true },
+          { "label": "Two-factor authentication", "detail": "Set up on your phone during the IT session.", "owner": "IT" },
+          { "label": "Email and calendar", "detail": "firstname@northwind.example", "owner": "IT" },
+          { "label": "Slack workspace access", "owner": "IT" },
+          { "label": "Role-based app access", "detail": "The specific tools your team uses, provisioned by request.", "owner": "IT" },
+          { "label": "VPN profile", "detail": "Needed for anything on the internal network.", "owner": "IT" }
+        ]
+      }
+    }
+  ]
+}

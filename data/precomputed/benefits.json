@@ -1,0 +1,49 @@
+{
+  "intent": "Benefits enrollment",
+  "summary": "Here are the Northwind health plans you can enroll in — compare them and pick the one that fits your life.",
+  "blocks": [
+    {
+      "type": "benefits_selector",
+      "props": {
+        "heading": "Choose your health plan",
+        "category": "Health plan",
+        "plans": [
+          {
+            "id": "essential",
+            "name": "Essential",
+            "tagline": "Low premium, higher deductible.",
+            "monthlyCost": 0,
+            "highlights": [
+              "$0 from your paycheck",
+              "HSA-eligible with a $750 Northwind contribution",
+              "Nationwide PPO network"
+            ]
+          },
+          {
+            "id": "balanced",
+            "name": "Balanced",
+            "tagline": "The middle path most new hires pick.",
+            "monthlyCost": 42,
+            "highlights": [
+              "Lower deductible than Essential",
+              "$20 primary-care copay",
+              "Dental and vision bundled in"
+            ],
+            "recommended": true
+          },
+          {
+            "id": "premier",
+            "name": "Premier",
+            "tagline": "Lowest out-of-pocket when you actually need care.",
+            "monthlyCost": 110,
+            "highlights": [
+              "Very low deductible",
+              "$10 copays across the board",
+              "Out-of-network coverage included"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

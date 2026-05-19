@@ -1,0 +1,24 @@
+{
+  "intent": "Meet your team",
+  "summary": "Here's the team you're joining at Northwind — your manager, your teammates, and where you all fit.",
+  "blocks": [
+    {
+      "type": "team_card",
+      "props": {
+        "manager": {
+          "name": "Priya Anand",
+          "title": "Engineering Manager, Onboarding Platform",
+          "note": "My door is always open — ask me anything in your first week, even the small stuff."
+        },
+        "teammates": [
+          { "name": "Marcus Bell", "title": "Senior Software Engineer" },
+          { "name": "Dana Whitfield", "title": "Product Designer" },
+          { "name": "Theo Nakamura", "title": "Software Engineer" },
+          { "name": "Renata Cole", "title": "Product Manager" },
+          { "name": "Sam Okafor", "title": "QA Engineer" }
+        ],
+        "orgSnippet": "The Onboarding Platform team sits inside Northwind's People Engineering group. You'll report to Priya, and the team works closely with People Ops and IT to make a new hire's first week feel effortless."
+      }
+    }
+  ]
+}

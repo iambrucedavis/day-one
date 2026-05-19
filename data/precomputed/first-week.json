@@ -1,0 +1,64 @@
+{
+  "intent": "First-week schedule",
+  "summary": "Here's how your first week at Northwind is shaped — five days, paced so it's not a firehose.",
+  "blocks": [
+    {
+      "type": "schedule_timeline",
+      "props": {
+        "heading": "Your first week",
+        "days": [
+          {
+            "day": "Mon",
+            "events": [
+              { "time": "9:00 AM", "title": "Welcome and badge pickup", "detail": "Front desk at Charlotte HQ, or a courier kit if you're remote." },
+              { "time": "10:30 AM", "title": "IT setup session", "detail": "Laptop, accounts, and two-factor with the IT team." },
+              { "time": "1:00 PM", "title": "Lunch with your onboarding buddy" }
+            ]
+          },
+          {
+            "day": "Tue",
+            "events": [
+              { "time": "9:30 AM", "title": "Team standup", "detail": "Meet the people you'll work with every day." },
+              { "time": "11:00 AM", "title": "Product walkthrough", "detail": "How Northwind's product actually works." },
+              { "time": "3:00 PM", "title": "First 1:1 with your manager" }
+            ]
+          },
+          {
+            "day": "Wed",
+            "events": [
+              { "time": "10:00 AM", "title": "Codebase and tooling tour" },
+              { "time": "2:00 PM", "title": "Shadow a customer call" }
+            ]
+          },
+          {
+            "day": "Thu",
+            "events": [
+              { "time": "9:30 AM", "title": "Benefits and HR Q&A", "detail": "Bring questions — nothing is too small." },
+              { "time": "1:00 PM", "title": "Your first real task", "detail": "Something small and scoped to ship by Friday." }
+            ]
+          },
+          {
+            "day": "Fri",
+            "events": [
+              { "time": "11:00 AM", "title": "Ship your first task" },
+              { "time": "3:30 PM", "title": "Week-one retro with your buddy", "detail": "What clicked, what's still fuzzy." }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "progress_ring",
+      "props": {
+        "heading": "Week-one milestones",
+        "tasks": [
+          { "label": "Accounts and laptop working", "status": "active" },
+          { "label": "Met the full team", "status": "todo" },
+          { "label": "Understand the product", "status": "todo" },
+          { "label": "Shipped a first small task", "status": "todo" },
+          { "label": "Week-one retro done", "status": "todo" }
+        ]
+      }
+    }
+  ]
+}
